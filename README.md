@@ -31,10 +31,10 @@ VIP trading-signals dashboard with live WebSocket push and a whale-liquidation r
 - **Telegram alert bots** and web scrapers for auction, listing and price monitoring
 
 ## 🛠️ Stack
-**Languages:** Python · JavaScript/TypeScript · SQL
-**Web:** React · Next.js · Node.js · FastAPI · Tailwind
-**Web3:** smart contracts · EVM & Solana · wallet integration · on-chain data
-**Infra:** Cloudflare (Workers, Pages, DNS) · AWS · Linux · WebSockets
+- **Languages:** Python · JavaScript/TypeScript · SQL
+- **Web:** React · Next.js · Node.js · FastAPI · Tailwind
+- **Web3:** smart contracts · EVM & Solana · wallet integration · on-chain data
+- **Infra:** Cloudflare (Workers, Pages, DNS) · AWS · Linux · WebSockets
 
 ## 📫 Work with me
 Available for freelance projects: web apps, smart contracts, dashboards, scrapers, bots and SEO.
